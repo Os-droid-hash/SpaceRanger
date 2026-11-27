@@ -14,11 +14,8 @@
 
 
 ------------------------------------------------------------------------------
- 1. WHAT IS IN THIS ZIP
+ 1. Info
 ------------------------------------------------------------------------------
-
-   EarthRangerShort.asm   The complete source code (single file)
-   readme.txt             This file
 
  The program uses only MASM and the Irvine32 library. It reads no data files
  and writes none. There are no invoke, proto or Windows API calls.
