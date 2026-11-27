@@ -1,7 +1,5 @@
-==============================================================================
  EARTH RANGER
  A text-mode arcade shooter with turn-based multiplayer, in x86 Assembly (MASM)
-==============================================================================
 
  Course     : EL-2003 Computer Organization and Assembly Language (COAL) Lab
  Semester   : Fall 2026
