@@ -9,7 +9,7 @@
  Section    : BCS-3C
  Instructor : Muhammad Owais
 
- Members    : Fatima Javed (Group Leader)   25K-0594
+ Members    : Fatima Javed                  25K-0594
               Osailah Atif                  25K-0789
 
 
